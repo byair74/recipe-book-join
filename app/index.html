@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ספר המתכונים</title>
+<meta name="theme-color" content="#c2410c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script>try{var t=localStorage.getItem('recipe-book.theme.v1');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap"><main id="view"></main></div>
+<nav class="tabbar" id="tabbar" aria-label="ניווט ראשי"></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="lightbox" hidden></div>
+<div id="qr-overlay" class="overlay" hidden role="dialog" aria-modal="true" aria-labelledby="qr-title">
+  <div class="sheetbox">
+    <h2 id="qr-title">הזמנה כקוד QR</h2>
+    <canvas id="qr-canvas" width="1" height="1" aria-label="קוד QR של ההזמנה"></canvas>
+    <p id="qr-note" class="note"></p>
+    <p id="qr-warn" class="msg err"></p>
+    <button class="primary wide" data-act="qr-close">סגירה</button>
+  </div>
+</div>
+<div id="share-menu" class="overlay" hidden role="dialog" aria-modal="true" aria-labelledby="share-title">
+  <div class="sheetbox">
+    <h2 id="share-title">שיתוף המתכון</h2>
+    <div class="menulist" data-menu="share">
+      <button type="button" data-act="share-picture"><b>שיתוף כתמונה אחת</b><small>כל המתכון עם התמונות בתמונה אחת. כל אפליקציה מקבלת אותה</small></button>
+      <button type="button" data-act="share-text"><b>טקסט עם קבצי התמונות</b><small>הטקסט והתמונות נשלחים יחד. מה שמוצג תלוי באפליקציה המקבלת</small></button>
+    </div>
+    <div class="menulist" data-menu="copy" hidden>
+      <button type="button" data-act="copy-picture"><b>העתקת התמונה</b><small>תמונה אחת של כל המתכון, להדבקה</small></button>
+      <button type="button" data-act="copy-all"><b>העתקת הטקסט</b><small>הטקסט בלבד, בלי תמונות</small></button>
+    </div>
+    <button class="wide" data-act="share-close">ביטול</button>
+  </div>
+</div>
+<script src="version.js"></script>
+<script src="applog.js"></script>
+<script src="logic.js"></script>
+<script src="invite.js"></script>
+<script src="webimage.js"></script>
+<script src="ai.js"></script>
+<script src="complete.js"></script>
+<script src="local.js"></script>
+<script src="github.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
