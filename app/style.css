@@ -226,6 +226,7 @@ html:not(.manager) .manager-only{display:none!important}
 #qr-canvas{display:block;margin:8px auto;width:min(100%,340px);height:auto;image-rendering:pixelated;border-radius:8px;background:#fff}
 .foldbody .gap{margin-top:10px}
 #inv-box .row{margin-top:14px}
+#inv-token-box .btn.wide{margin-top:12px}  /* the read-only key link sits apart from the field above it */
 /* the disconnect button sits apart from the form's buttons above it */
 .foldbody>button.danger.wide{margin-top:16px}
 
